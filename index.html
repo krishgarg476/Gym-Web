@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Infinity Fitness Dholpur - Best Gym at Ghantaghar Road. Strength training, cardio, and bodybuilding events. Partnered with Dr. Manoj Tyagi. Join the #1 fitness community in Rajasthan.">
+    <meta name="keywords" content="Gym in Dholpur, Infinity Fitness, Best Gym Rajasthan, Ghantaghar Gym, Dr. Manoj Tyagi Orthopedic">
+    
+    <title>Infinity Fitness Dholpur | Best Gym Ghantaghar Road 2026</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* --- CUSTOM THEME VARIABLES --- */
+        :root {
+            --primary-color: #D4F114; /* Neon Green */
+            --bg-black: #050505;
+            --bg-dark: #121212;
+            --card-bg: #1a1a1a;
+            --text-white: #FFFFFF;
+            --text-gray: #B0B0B0;
+        }
+
+        /* --- GLOBAL STYLES --- */
+        html, body {
+            overflow-x: hidden !important; /* STRICTLY Prevents side-scrolling */
+            width: 100%;
+            position: relative;
+            background-color: var(--bg-black);
+            color: var(--text-white);
+            font-family: 'Roboto', sans-serif;
+        }
+
+        /* FIX FOR EXTRA WHITE SPACE ON RIGHT SIDE */
+        .container, .row {
+            max-width: 100%;
+        }
+        body {
+            background-color: var(--bg-black);
+            color: var(--text-white);
+            font-family: 'Roboto', sans-serif;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .navbar-brand {
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        p { color: var(--text-gray); }
+
+        /* --- UTILITIES --- */
+        .text-primary { color: var(--primary-color) !important; }
+        .bg-primary { background-color: var(--primary-color) !important; }
+        .fw-black { font-weight: 900; }
+        
+        /* --- NAVIGATION --- */
+        .navbar {
+            background: rgba(0, 0, 0, 0.95);
+            padding: 15px 0;
+            border-bottom: 1px solid #333;
+            z-index: 1000;
+        }
+        .nav-link {
+            color: var(--text-white) !important;
+            font-weight: 600;
+            margin-left: 20px;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+        .nav-link:hover { color: var(--primary-color) !important; }
+
+        /* --- LANGUAGE TOGGLE (SLEEK CAPSULE) --- */
+        .lang-switch-wrapper {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid #333;
+            border-radius: 30px;
+            padding: 3px;
+            display: flex;
+            align-items: center;
+            margin-right: 15px;
+        }
+
+        .btn-lang {
+            background: transparent;
+            border: none;
+            color: #888;
+            padding: 5px 12px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            line-height: 1;
+        }
+
+        .btn-lang.active {
+            background-color: var(--primary-color);
+            color: black;
+            box-shadow: 0 0 10px rgba(212, 241, 20, 0.4);
+        }
+
+        .btn-lang:hover:not(.active) {
+            color: var(--text-white);
+        }
+
+        /* --- BUTTONS --- */
+        .btn-custom {
+            background-color: var(--primary-color);
+            color: black; 
+            padding: 10px 30px;
+            font-weight: 800;
+            border: 2px solid var(--primary-color);
+            border-radius: 0; 
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            animation: pulse-green 2s infinite; 
+            text-decoration: none; /* Ensure no underline on link buttons */
+        }
+        .btn-custom:hover {
+            background-color: transparent;
+            color: var(--primary-color);
+            box-shadow: 0 0 20px rgba(212, 241, 20, 0.4);
+        }
+
+        .btn-outline-custom {
+            border: 2px solid var(--text-white);
+            color: var(--text-white);
+            padding: 10px 30px;
+            font-weight: 800;
+            text-transform: uppercase;
+            border-radius: 0;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .btn-outline-custom:hover {
+            border-color: var(--primary-color);
+            color: var(--primary-color);
+            background: transparent;
+        }
+        
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(212, 241, 20, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(212, 241, 20, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 241, 20, 0); }
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            text-shadow: 2px 2px 0px var(--primary-color);
+        }
+        @media (min-width: 992px) { .hero h1 { font-size: 4.5rem; } }
+
+        /* --- SERVICES CARD SECTION --- */
+        .service-card {
+            background: var(--card-bg);
+            border: 1px solid #333;
+            padding: 40px 30px;
+            height: 100%;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .service-icon {
+            font-size: 3.5rem;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover .service-icon {
+            transform: scale(1.1);
+            text-shadow: 0 0 15px var(--primary-color);
+        }
+
+        .service-card h4 {
+            color: var(--text-white);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        /* --- PRICING CARDS --- */
+        .pricing-card {
+            background: var(--card-bg);
+            border: 1px solid #333;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+        }
+        .price-tag {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--text-white);
+        }
+        .price-tag span { font-size: 1rem; color: var(--text-gray); }
+
+        /* --- TESTIMONIALS --- */
+        .testimonial-box {
+            background: #111;
+            padding: 25px;
+            border-left: 4px solid var(--primary-color);
+            margin: 10px;
+        }
+
+        /* --- FORM STYLES --- */
+        .form-control, .form-select {
+            background-color: #222;
+            border: 1px solid #444;
+            color: white;
+            padding: 12px;
+            border-radius: 0;
+        }
+        .form-control::placeholder { color: #bbbbbb !important; opacity: 1; }
+        .form-control:focus {
+            background-color: #333;
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            box-shadow: none;
+        }
+
+        /* --- MAP --- */
+        .map-container iframe {
+            width: 100%;
+            height: 400px;
+            filter: grayscale(100%) invert(92%) contrast(83%);
+            border: 2px solid var(--primary-color);
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-nav" tabindex="0">
+
+    <nav class="navbar navbar-expand-lg fixed-top" id="main-nav">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="assets/logo.png" alt="Infinity Fitness Logo" 
+                     style="height: 60px; object-fit: contain; filter: invert(1) hue-rotate(180deg);">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars text-white fs-3"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase align-items-center">
+                    <li class="nav-item">
+                        <div class="lang-switch-wrapper">
+                            <button class="btn-lang active" id="btn-en" onclick="setLang('en')">EN</button>
+                            <button class="btn-lang" id="btn-hi" onclick="setLang('hi')">HI</button>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#home" data-en="Home" data-hi="होम">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" data-en="About" data-hi="परिचय">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services" data-en="Services" data-hi="सेवाएं">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing" data-en="Pricing" data-hi="मूल्य">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a></li>
+                </ul>
+                
+                <a href="#contact" class="btn btn-custom d-block d-lg-inline-block mx-auto me-lg-0 ms-lg-3 mt-3 mt-lg-0 align-self-center" data-en="Join Now" data-hi="अभी जुड़ें">Join Now</a>
+                
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <video autoplay muted loop playsinline id="heroVideo" style="position: absolute; right: 0; bottom: 0; min-width: 100%; min-height: 100%; z-index: 0; object-fit: cover; filter: brightness(0.4);">
+            <source src="assets/hero-video.mp4" type="video/mp4">
+        </video>
+        
+        <div class="container hero-content text-center" style="z-index: 2;" data-aos="zoom-in">
+            <h5 class="text-primary fw-bold mb-3" data-en="WELCOME TO DHOLPUR'S FINEST" data-hi="धौलपुर का सर्वश्रेष्ठ जिम">WELCOME TO DHOLPUR'S FINEST</h5>
+            <h1 class="mb-4">
+                <span data-en="UNLEASH YOUR" data-hi="अपनी ताकत">UNLEASH YOUR</span> <br>
+                <span class="text-primary" data-en="STRENGTH" data-hi="पहचानें">STRENGTH</span>
+            </h1>
+            <p class="lead mb-5 text-white">
+                <span data-en="Partnered with Dr. Manoj Tyagi" data-hi="डॉ. मनोज त्यागी के साथ संबद्ध">Partnered with Dr. Manoj Tyagi</span><br>
+                <small class="text-gray">(Orthopedic Surgeon, Dharshan Hospital)</small>
+            </p>
+            
+            <div class="d-flex flex-column flex-lg-row justify-content-center align-items-center gap-3">
+                <a href="#contact" class="btn btn-custom" data-en="Get Free Trial" data-hi="मुफ्त ट्रायल लें">Get Free Trial</a>
+                <a href="https://www.instagram.com/infinityfitness.dholpur/" target="_blank" class="btn btn-outline-custom"><i class="fab fa-instagram"></i> View Reels</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1375&auto=format&fit=crop" class="img-fluid border border-secondary" alt="Infinity Fitness Interior" loading="lazy">
+                </div>
+                <div class="col-lg-6 ps-lg-5" data-aos="fade-left">
+                    <h5 class="text-primary fw-bold">WHO WE ARE</h5>
+                    <h2 class="fw-black mb-4" data-en="MORE THAN JUST A GYM" data-hi="सिर्फ एक जिम नहीं">MORE THAN JUST A <span class="text-primary">GYM</span></h2>
+                    <p data-en="Located at Ghantaghar Road , Infinity Fitness is where iron meets will. We provide a premium environment for serious athletes. Partnered with health experts to ensure safety." data-hi="घंटा घर स्थित इन्फिनिटी फिटनेस वह जगह है जहां जुनून ताकत से मिलता है। हम गंभीर एथलीटों के लिए एक प्रीमियम वातावरण प्रदान करते हैं।">
+                        Located at Ghantaghar Road , Infinity Fitness is where iron meets will. We provide a premium environment for serious athletes. Partnered with health experts to ensure safety.
+                    </p>
+                    
+                    <div class="row mt-4" id="stats-section">
+                        <div class="col-4 text-center">
+                            <h2 class="text-primary fw-bold"><span class="counter" data-target="3000">0</span>+</h2>
+                            <small class="text-uppercase">IG Fam</small>
+                        </div>
+                        <div class="col-4 text-center">
+                            <h2 class="text-primary fw-bold">Daily</h2>
+                            <small class="text-uppercase">5AM - 10PM</small>
+                        </div>
+                        <div class="col-4 text-center">
+                            <h2 class="text-primary fw-bold"><span class="counter" data-target="100">0</span>%</h2>
+                            <small class="text-uppercase">Results</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5" style="background-color: var(--bg-dark);">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h5 class="text-primary fw-bold" data-en="OUR FACILITIES" data-hi="हमारी सुविधाएं">OUR FACILITIES</h5>
+                <h2 data-en="TRAIN LIKE A BEAST" data-hi="दमदार ट्रेनिंग करें">TRAIN LIKE A <span class="text-primary">BEAST</span></h2>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card text-center">
+                        <i class="fas fa-dumbbell service-icon"></i>
+                        <h4 data-en="Strength Training" data-hi="स्ट्रेंथ ट्रेनिंग">Strength Training</h4>
+                        <p data-en="Fully equipped with heavy dumbbells, Olympic barbells, and premium benches for your deadlifts and squats." data-hi="भारी डम्बल, ओलंपिक बारबेल और प्रीमियम बेंच के साथ पूरी तरह सुसज्जित।">
+                            Fully equipped with heavy dumbbells, Olympic barbells, and premium benches for your deadlifts and squats.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card text-center">
+                        <i class="fas fa-heartbeat service-icon"></i>
+                        <h4 data-en="Specialized Machines" data-hi="आधुनिक मशीनें">Specialized Machines</h4>
+                        <p data-en="Featuring Multi-Thrust and Hip-Thrust machines you won't find easily elsewhere in Dholpur." data-hi="मल्टी-थ्रस्ट और हिप-थ्रस्ट मशीनों के साथ जो आपको धौलपुर में आसानी से नहीं मिलेंगी।">
+                            Featuring Multi-Thrust and Hip-Thrust machines you won't find easily elsewhere in Dholpur.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card text-center">
+                        <i class="fas fa-trophy service-icon"></i>
+                        <h4 data-en="Events & Competitions" data-hi="इवेंट्स और प्रतियोगिताएं">Events & Competitions</h4>
+                        <p data-en="Join our legendary Bench Press and Squat competitions. Test your limits and win prizes." data-hi="हमारी बेंच प्रेस और स्क्वाट प्रतियोगिताओं में भाग लें। अपनी सीमाएं परखें और पुरस्कार जीतें।">
+                            Join our legendary Bench Press and Squat competitions. Test your limits and win prizes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h5 class="text-primary fw-bold">MEMBERSHIPS</h5>
+                <h2 data-en="CHOOSE YOUR PLAN" data-hi="अपनी योजना चुनें">CHOOSE YOUR <span class="text-primary">PLAN</span></h2>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-card p-4 text-center h-100">
+                        <h4 class="text-white">BASIC</h4>
+                        <div class="price-tag my-3">₹1,500<span>/mo</span></div>
+                        <ul class="list-unstyled text-gray mb-4">
+                            <li><i class="fas fa-check text-primary me-2"></i> Gym Access</li>
+                            <li><i class="fas fa-check text-primary me-2"></i> Cardio Zone</li>
+                            <li><i class="fas fa-check text-primary me-2"></i> General Guidance</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline-custom w-100">Choose Basic</a>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pricing-card p-4 text-center h-100" style="border-color: var(--primary-color);">
+                        <div class="badge bg-primary text-black position-absolute top-0 end-0 m-3">POPULAR</div>
+                        <h4 class="text-white">PREMIUM</h4>
+                        <div class="price-tag my-3">₹2,500<span>/mo</span></div>
+                        <ul class="list-unstyled text-gray mb-4">
+                            <li><i class="fas fa-check text-primary me-2"></i> <strong>Everything in Basic</strong></li>
+                            <li><i class="fas fa-check text-primary me-2"></i> Personal Training Support</li>
+                            <li><i class="fas fa-check text-primary me-2"></i> Diet Consultation</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-custom w-100">Choose Premium</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-black">WALL OF <span class="text-primary">LOVE</span></h2>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-md-8 text-center">
+                                <div class="testimonial-box">
+                                    <p class="fs-5 fst-italic">"Best gym in Dholpur city. The machines are top notch and the vibe is very motivating."</p>
+                                    <h5 class="text-primary mt-3">- Rahul Sharma (via Instagram)</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-md-8 text-center">
+                                <div class="testimonial-box">
+                                    <p class="fs-5 fst-italic">"Dr. Tyagi's events are amazing. Won the Squat competition last year! Join if you are serious."</p>
+                                    <h5 class="text-primary mt-3">- Vikram Singh</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="py-5 bg-primary text-black">
+        <div class="container text-center" data-aos="zoom-in">
+            <h2 class="fw-black mb-3 text-black">NEW YEAR 2026 CHALLENGE</h2>
+            <p class="lead mb-4 fw-bold">Kickstart your year with our Dumbbell Bench Press & Squat Competition!</p>
+            <p class="mb-4 fw-bold"><i class="fas fa-calendar-alt"></i> January 2026 | <i class="fas fa-map-marker-alt"></i> Ghantaghar Road</p>
+            <a href="#contact" class="btn btn-dark text-white fw-bold px-5">REGISTER NOW</a>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right">
+                    <h5 class="text-primary fw-bold">GET IN TOUCH</h5>
+                    <h2 class="mb-4">START YOUR JOURNEY</h2>
+                    <p class="mb-4">Don't wait. Visit us today.</p>
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="fas fa-map-marker-alt text-primary fs-4 mt-1 me-3"></i>
+                        <div><h5 class="mb-0">Ghantaghar Road, Dholpur, RJ - 328001</h5></div>
+                    </div>
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="fas fa-phone-alt text-primary fs-4 mt-1 me-3"></i>
+                        <div><h5 class="mb-0">+91-8956921519 / +91-8949131212</h5></div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://www.instagram.com/infinityfitness.dholpur/" class="text-white fs-3 me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/918956921519" class="text-white fs-3"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="p-4" style="background: #1a1a1a; border: 1px solid #333;">
+                        <form onsubmit="event.preventDefault(); sendToWhatsapp();">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="text-white mb-2 small">FULL NAME</label>
+                                    <input type="text" id="name" class="form-control" placeholder="Ex: Amit Singh" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="text-white mb-2 small">PHONE NUMBER</label>
+                                    <input type="tel" id="phone" class="form-control" placeholder="Ex: 98765 43210" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="text-white mb-2 small">INTERESTED IN</label>
+                                <select id="service" class="form-select text-white" style="background-color: #222; border-color: #444;">
+                                    <option value="Free Trial">1-Day Free Trial</option>
+                                    <option value="Membership Price">Membership Pricing</option>
+                                    <option value="Personal Training">Personal Training</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="text-white mb-2 small">MESSAGE</label>
+                                <textarea id="message" class="form-control" rows="3" placeholder="Any questions?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-custom w-100 fw-bold fs-5">
+                                <i class="fab fa-whatsapp me-2"></i> SEND TO WHATSAPP
+                            </button>
+                        </form>
+                    </div>
+                    <div class="map-container mt-4">
+                        <iframe src="https://www.google.com/maps?q=Ghanta+Ghar+Dholpur+Rajasthan&output=embed" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 text-center border-top border-secondary bg-black">
+        <div class="container">
+            <p class="mb-0">© 2026 Infinity Fitness. All Rights Reserved.</p>
+            <small class="text-muted">Designed by Krish Garg</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // NAVBAR SCROLL EFFECT
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-black');
+            }
+        });
+
+        // COUNTER ANIMATION FOR STATS (3K+ and 100%)
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200; 
+
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    
+                    const inc = target / speed;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 20);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            });
+        };
+
+        let hasAnimated = false;
+        const statsSection = document.querySelector('#stats-section');
+        
+        const observer = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting && !hasAnimated) {
+                animateCounters();
+                hasAnimated = true;
+            }
+        });
+
+        if(statsSection) {
+            observer.observe(statsSection);
+        }
+
+        // WHATSAPP SENDER
+        function sendToWhatsapp() {
+            let name = document.getElementById('name').value;
+            let phone = document.getElementById('phone').value;
+            let service = document.getElementById('service').value;
+            let message = document.getElementById('message').value;
+
+            if (name === "" || phone === "") { alert("Please enter Name & Phone"); return; }
+
+            let whatsappMessage = `*New Website Inquiry* %0a-----------------------%0a Name: ${name} %0a Phone: ${phone} %0a Service: ${service} %0a Message: ${message}`;
+            window.open(`https://wa.me/918956921519?text=${whatsappMessage}`, '_blank').focus();
+        }
+
+        // LANGUAGE TRANSLATOR (Simple JS)
+        function setLang(lang) {
+            document.querySelectorAll('.btn-lang').forEach(btn => btn.classList.remove('active'));
+            document.getElementById('btn-' + lang).classList.add('active');
+
+            const elements = document.querySelectorAll('[data-en]');
+            elements.forEach(el => {
+                if (lang === 'hi' && el.getAttribute('data-hi')) {
+                    if(el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                        el.placeholder = el.getAttribute('data-hi');
+                    } else {
+                        el.innerText = el.getAttribute('data-hi');
+                    }
+                } else {
+                    if(el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                        el.placeholder = el.getAttribute('data-en');
+                    } else {
+                        el.innerText = el.getAttribute('data-en');
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>
